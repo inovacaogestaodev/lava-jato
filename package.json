@@ -1,0 +1,8 @@
+{
+  "name": "lava-jato",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": { "test": "node --test --test-force-exit tests/api.test.js" },
+  "dependencies": { "pg": "8.13.1" }
+}
